@@ -46,45 +46,37 @@ Contributed to frontend and backend integration.
 
 🛠️ Technical Skills
 
-1. Frontend Development :
+1. Languages :
 
-React.js
-Next.js
-JavaScript (ES6+)
-TypeScript
-HTML5
-CSS3
-Redux
+JavaScript, TypeScript, Python, C #, DotNet 
 
-2. Backend Development : 
+2. Frontend Development :
 
-Node.js
-Express.js
-RESTful APIs
-API Integration
-Authentication & Authorization
+React.js, Next.js, Redux, Material UI, HTML5, CSS3, responsive design, component-based UI
+development
 
-3. Databases :
+3. Backend Development : 
+
+Node.js, Express.js, REST API design and integration, JWT authentication & authorization,
+NestJS API integration, GoLang, Python (FastAPI, Django), microservice-based architectures
+
+4. Databases :
    
-MongoDB
-MySQL
-SQL
-Podtgresql
+PostgreSQL, MongoDB, SQL, query optimization
 
-4. Tools & Technologies : 
+5. Cloud & Deployment : 
 
-Git & GitHub
-Postman
-VS Code
-Claude
-Cursor
-GitHub Copilot
-ChatGPT
-Aws Aws lambda
-Docker
-Vercel
-Azure
+AWS (cloud deployments), Vercel, Docker
 
+6. Dev Tools & AI :
+
+Docker, Docker Compose, Azure, Kubernetes, Git, GitHub, VS Code, GoLang, Cursor, Claud
+
+7. Engineering Practices : 
+
+Windsurf, GitHub Copilot, AI-assisted development, debugging & troubleshooting, testing,
+code reviews, performance optimization, scalable, feature delivery
+   
 🤖 AI-Assisted Development
 
 I use AI-powered development tools to improve my development workflow, including:
