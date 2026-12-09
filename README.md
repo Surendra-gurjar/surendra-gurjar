@@ -46,7 +46,8 @@ Contributed to frontend and backend integration.
 
 🛠️ Technical Skills
 
-1. Frontend Development
+1. Frontend Development :
+
 React.js
 Next.js
 JavaScript (ES6+)
@@ -55,20 +56,23 @@ HTML5
 CSS3
 Redux
 
-2. Backend Development
+2. Backend Development : 
+
 Node.js
 Express.js
 RESTful APIs
 API Integration
 Authentication & Authorization
 
-Databases
+3. Databases :
+   
 MongoDB
 MySQL
 SQL
 Podtgresql
 
-3. Tools & Technologies
+4. Tools & Technologies : 
+
 Git & GitHub
 Postman
 VS Code
